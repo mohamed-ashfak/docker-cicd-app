@@ -1,5 +1,9 @@
 # Dockerised Web App with CI Pipeline
 
+## Architecture
+
+[![docker-cicd-app architecture diagram](https://gitdiagram.com/mohamed-ashfak/docker-cicd-app/diagram.png)](https://gitdiagram.com/mohamed-ashfak/docker-cicd-app)
+
 A personal learning/portfolio project by **Mohamed Ashfak** (Sharjah, UAE),
 built with AI assistance to practise DevOps fundamentals. This is not
 production or employer work — it demonstrates the workflow end to end:
